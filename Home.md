@@ -4,5 +4,5 @@ Welcome to the curso_git_1 wiki!
 
 [bug 1](https://www.google.com)
 
-### Seção funcionalidades
+## Seção funcionalidades
 Funcionalidade 1
