@@ -1,1 +1,1 @@
-Desenvolvido por: _João André Dávila Bitencourt_
+Desenvolvido por: _João André Dávila Bitencourt - davila.joao@gmail.com_
